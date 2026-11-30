@@ -33,13 +33,13 @@
     "test:profanity-integration": "node scripts/test-profanity-integration.mjs"
   },
   "devDependencies": {
-    "@types/node": "26.6.1",
-    "prettier": "3.9.7",
+    "@types/node": "26.6.11",
+    "prettier": "3.10.1",
     "typescript": "7.0.2",
-    "vitest": "4.1.11"
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=24"
   },
-  "packageManager": "npm@11.16.0"
+  "packageManager": "npm@11.21.3"
 }
