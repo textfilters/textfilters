@@ -81,6 +81,16 @@ describe("Russian adjective regression coverage", () => {
 
 describe("Russian inflected and compound insult regressions", () => {
   it.each([
+    "выблядок",
+    "выблядка",
+    "выблядку",
+    "выблядком",
+    "выблядке",
+    "выблядки",
+    "выблядков",
+    "выблядкам",
+    "выблядками",
+    "выблядках",
     "ебанат",
     "ебаната",
     "ебанатами",
