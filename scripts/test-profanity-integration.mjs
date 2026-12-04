@@ -58,6 +58,7 @@ assert.equal(englishFilter.check("fagot"), false);
 assert.equal(englishFilter.check("s hit"), false);
 assert.equal(englishFilter.check("sh it"), false);
 assert.equal(englishFilter.check("f u c k"), true);
+assert.equal(englishFilter.censor("f.u.c.k"), "*******");
 assert.equal(englishFilter.check("shitake"), false);
 assert.deepEqual(
   combinedFilter.find("😀 х-у-й and faggot").map(({ data }) => data.dictionary),
